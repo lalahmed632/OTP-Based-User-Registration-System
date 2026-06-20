@@ -1,0 +1,6 @@
+@SignUpWithOtp_HostAddress = http://localhost:5073
+
+GET {{SignUpWithOtp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
